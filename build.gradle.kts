@@ -9,10 +9,10 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.jmailen.gradle.kotlinter.tasks.LintTask
 import kotlin.jvm.java
 
-val vertxVersion = "5.1.6"
-val awsSdkVersion = "2.54.7"
+val vertxVersion = "5.2.3"
+val awsSdkVersion = "2.60.0"
 val junitVersion = "6.1.3"
-val logbackVersion = "1.6.5"
+val logbackVersion = "1.6.8"
 val localstackVersion = "0.2.23"
 
 val branchName = gitBranch()
@@ -25,13 +25,13 @@ repositories {
 
 plugins {
     `java-library`
-    id("io.github.ben-manes.versions") version "0.66.0"
-    id("org.jmailen.kotlinter") version "5.7.0"
+    id("io.github.ben-manes.versions") version "0.67.0"
+    id("org.jmailen.kotlinter") version "5.7.1"
     id("com.adarshr.test-logger") version "4.0.0"
     id("com.vanniktech.maven.publish") version "0.37.0"
-    id("org.jetbrains.dokka") version "2.2.0"
+    id("org.jetbrains.dokka") version "2.3.0"
 
-  kotlin("jvm") version "2.4.21"
+  kotlin("jvm") version "2.5.0"
 }
 
 group = groupValue
