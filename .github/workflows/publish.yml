@@ -1,8 +1,9 @@
-name: publish-prod.yml
+name: Publish to Maven Central
 on:
   push:
     branches:
-      - 'master'
+      - develop
+      - master
 jobs:
   build:
     runs-on: ubuntu-24.04-arm
@@ -26,7 +27,5 @@ jobs:
           ORG_GRADLE_PROJECT_signingInMemoryKeyId: ${{ secrets.ORG_GRADLE_PROJECT_SIGNINGINMEMORYKEYID }}
           ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.ORG_GRADLE_PROJECT_SIGNINGINMEMORYKEYPASSWORD }}
         run: |
-          # dir
-
           ./gradlew build -x test
           ./gradlew publishToMavenCentral -x test --stacktrace
